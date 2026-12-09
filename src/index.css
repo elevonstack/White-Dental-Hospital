@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: #371157;
+  --color-brand-purple-dark: #240a3a;
+  --color-brand-purple-light: #4c1879;
+  --color-brand-purple-subtle: #f8f3fc;
+  --color-accent-yellow: #FFF256;
+  --color-accent-yellow-dark: #ebd826;
+  --color-accent-yellow-light: #fffde0;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+:root {
+  --purple-brand: #371157;
+  --yellow-accent: #FFF256;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #1e293b;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+img, video, canvas, svg {
+  max-width: 100%;
+}
